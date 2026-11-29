@@ -112,6 +112,7 @@
     transmission_4-gtk
     fstl
     easyeffects
+    myx
 
     # Virtualization frontends
     virt-manager
