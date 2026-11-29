@@ -74,7 +74,28 @@
 
     # GNOME/GTK apps and integration bits shared by both desktop sessions
     nautilus
-    loupe
+    (symlinkJoin {
+      name = "${loupe.name}-dark";
+      inherit (loupe) meta;
+      paths = [ loupe ];
+      nativeBuildInputs = [ makeWrapper ];
+      postBuild = ''
+        # Wrap the cached package without recompiling Loupe.
+        wrapProgram "$out/bin/loupe" \
+          --unset GTK_THEME \
+          --set ADW_DEBUG_COLOR_SCHEME prefer-dark
+
+        # Route desktop and D-Bus launches through the same wrapper.
+        desktopFile=share/applications/org.gnome.Loupe.desktop
+        serviceFile=share/dbus-1/services/org.gnome.Loupe.service
+        cp --remove-destination "${loupe}/$desktopFile" "$out/$desktopFile"
+        cp --remove-destination "${loupe}/$serviceFile" "$out/$serviceFile"
+        substituteInPlace "$out/$desktopFile" \
+          --replace-fail "Exec=loupe" "Exec=$out/bin/loupe"
+        substituteInPlace "$out/$serviceFile" \
+          --replace-fail "${loupe}/bin/loupe" "$out/bin/loupe"
+      '';
+    })
     papers
     showtime
     gnome-calculator
