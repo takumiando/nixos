@@ -6,7 +6,7 @@
       ./hardware/ramona.nix
       ../modules/common.nix
       ../modules/keyboard.nix
-      ../modules/noctalia.nix
+      ../modules/sway.nix
       ../modules/numworks.nix
     ];
 
