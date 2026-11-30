@@ -6,7 +6,7 @@
       ./hardware/emma.nix
       ../modules/common.nix
       ../modules/keyboard.nix
-      ../modules/noctalia.nix
+      ../modules/zooey.nix
       ../modules/swapfile.nix
       ../modules/numworks.nix
     ];
