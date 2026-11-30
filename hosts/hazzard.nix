@@ -5,7 +5,7 @@
     [
       ./hardware/hazzard.nix
       ../modules/common.nix
-      ../modules/noctalia.nix
+      ../modules/sway.nix
       ../modules/sc-printers.nix
       ../modules/keyboard.nix
       ../modules/xilinx.nix
