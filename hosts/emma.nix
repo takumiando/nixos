@@ -6,7 +6,7 @@
       ./hardware/emma.nix
       ../modules/common.nix
       ../modules/keyboard.nix
-      ../modules/zooey.nix
+      ../modules/sway.nix
       ../modules/swapfile.nix
       ../modules/numworks.nix
     ];
