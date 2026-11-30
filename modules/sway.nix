@@ -3,6 +3,8 @@
 {
   imports = [ ./desktop.nix ];
 
+  home-manager.users.takumi.imports = [ ../home/sway.nix ];
+
   environment.systemPackages = with pkgs; [
     swaybg
     swaynotificationcenter
