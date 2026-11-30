@@ -6,7 +6,7 @@
       ./hardware/zooey.nix
       ../modules/common.nix
       ../modules/keyboard.nix
-      ../modules/noctalia.nix
+      ../modules/sway.nix
     ];
 
   networking.hostName = "zooey";
