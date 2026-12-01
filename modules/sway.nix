@@ -24,6 +24,7 @@
     hyprlock
     nwg-displays
     mate-polkit
+    wifitui
   ];
 
   programs.sway = {
