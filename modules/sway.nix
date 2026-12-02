@@ -6,7 +6,7 @@
   home-manager.users.takumi.imports = [ ../home/sway.nix ];
 
   environment.systemPackages = with pkgs; [
-    swaybg
+    awww
     swaynotificationcenter
     swayosd
     waybar
