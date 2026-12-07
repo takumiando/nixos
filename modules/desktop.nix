@@ -114,6 +114,9 @@
     easyeffects
     myx
 
+    # Office
+    libreoffice
+
     # Virtualization frontends
     virt-manager
 
