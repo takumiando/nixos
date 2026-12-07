@@ -101,6 +101,13 @@
           "Audiowide"
           "Inter"
           "Inter Tight"
+          "M PLUS 1"
+          "M PLUS 1 Code"
+          "M PLUS 1p"
+          "M PLUS 2"
+          "M PLUS Code Latin"
+          "M PLUS Rounded 1c"
+          "M PLUS U"
         ];
       })
     ];
