@@ -352,6 +352,9 @@
     iw
     bluetui
 
+    # Audio
+    wiremix
+
     # Development tools
     gh
     chafa
